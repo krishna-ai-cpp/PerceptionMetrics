@@ -226,3 +226,12 @@ _To make your first contribution, follow this [Guide](https://github.com/JdeRobo
 
 # Acknowledgements
 LiDAR segmentation support is built upon open-source work from [Open3D-ML](https://github.com/isl-org/Open3D-ML), [mmdetection3d](https://github.com/open-mmlab/mmdetection3d), [SphereFormer](https://github.com/dvlab-research/SphereFormer), and [LSK3DNet](https://github.com/FengZicai/LSK3DNet).
+
+## Preview
+
+<p>
+  <img src="docs/preview/preview.png" width="49%" alt="PerceptionMetrics — Compare predictions">
+  <img src="docs/preview/demo.gif" width="49%" alt="PerceptionMetrics — Review detection metrics">
+</p>
+
+<!-- Replace docs/preview/preview.png with a screenshot and docs/preview/demo.gif with a demo GIF. Keep these filenames to update the preview automatically. -->
